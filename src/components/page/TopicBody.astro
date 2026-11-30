@@ -44,7 +44,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
             <div class="ttable" data-reveal>
               <table>
                 <thead><tr>{b.head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
-                <tbody>{b.rows.map((r) => <tr>{r.map((c, ci) => (ci === 0 ? <th scope="row">{c}</th> : <td>{c}</td>))}</tr>)}</tbody>
+                <tbody>{b.rows.map((r) => <tr>{r.map((c, ci) => (ci === 0 ? <th scope="row">{c}</th> : <td data-label={b.head[ci]}>{c}</td>))}</tr>)}</tbody>
               </table>
             </div>
           )}
